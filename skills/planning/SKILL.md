@@ -7,6 +7,13 @@ description: Use when planning the creation or revision of skills or the structu
 
 For each affected capability, decide whether to reuse, revise, or create a skill. Apply the repository structure, responsibility, documentation, and setup rules to the parts the change affects.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| スキル管理 | 公開スキルの新設・改訂を計画する |
+| 計画 | 公開スキルの新設・改訂を計画する |
+
 ## Start from existing capabilities
 
 Inspect relevant existing skills before defining new ones.
@@ -37,6 +44,7 @@ Define when each published skill should be activated from externally recognizabl
 Use the same activation boundary in the repository README, the skill frontmatter description, and the opening usage guidance.
 Choose a work type that can be recognized before inspection. For each conditional procedure, identify the observation during that work that makes the procedure applicable. Keep that observation in the body unless it selects a different responsible skill.
 Define the installation method that makes each published skill available to its target system.
+Choose each skill’s task routes according to [repository-skill-routing](https://github.com/supersovaa/repository-skill-routing/blob/main/SKILL.md) when planning its installation.
 Identify adjacent concerns that are easy to confuse with each responsibility and assign each concern to its actual owner.
 Describe the current responsibility allocation with affirmative ownership statements.
 Name the owning skill when one is already selected; otherwise assign the concern to a separate skill responsibility.

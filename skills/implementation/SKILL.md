@@ -7,6 +7,13 @@ description: Use when carrying out a planned change in a repository that publish
 
 Start from the settled development plan. Apply the definition, documentation, and setup rules below to the components that plan changes.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| スキル管理 | 公開スキルと導入手順を実装する |
+| 実装 | 公開スキルと導入手順を実装する |
+
 ## Follow the settled boundaries
 
 Read the selected development plan from the current work context or the durable planning artifact selected by the surrounding workflow.
@@ -53,6 +60,7 @@ Record when each published skill should be activated from externally recognizabl
 Use the same activation boundary in the repository README, the skill frontmatter description, and the opening usage guidance.
 Write the entry around the kind of work the user or enclosing workflow requests. In the body, put each conditional procedure with the condition that makes it applicable. Include a prerequisite in the entry only when it distinguishes the responsible skill.
 Record how to install the published skill set into its target skill system.
+Declare each published skill’s routes in its own `SKILL.md` using [repository-skill-routing](https://github.com/supersovaa/repository-skill-routing/blob/main/SKILL.md).
 For adjacent concerns that need explicit distinction, record their actual owner.
 Write responsibility boundaries as affirmative ownership statements.
 Name the owning skill when one is already selected; otherwise assign the concern to a separate skill responsibility.

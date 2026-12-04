@@ -9,6 +9,13 @@ Review the resulting `SKILL.md` or equivalent as a complete behavioral specifica
 
 Inspect related skills, the repository layout, governing instructions, the public README, and setup artifacts as needed to judge activation, responsibility and phase boundaries, installation, or recurring cost.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| レビュー | 公開スキルの定義・導入案内をレビューする |
+| スキル管理 | 公開スキルの定義・導入案内をレビューする |
+
 ## Check activation
 
 Treat the frontmatter description and opening usage guidance as activation-routing surfaces.
@@ -20,6 +27,7 @@ Check a normal request for the work type that does not mention the issue the ski
 
 When the reviewed skill is published from a repository, confirm that the repository README states when each published skill should be activated.
 Confirm that the README explains how to install the published skill set.
+Check each published skill’s route declaration against its activation boundaries and the format in [repository-skill-routing](https://github.com/supersovaa/repository-skill-routing/blob/main/SKILL.md).
 Confirm that README activation guidance uses the same responsibility boundary as the corresponding frontmatter description and opening usage guidance.
 Confirm that the activation and installation guidance matches the skill definitions, repository layout, and target skill system.
 Keep detailed operational behavior in the skill definitions rather than duplicating it into the README.
